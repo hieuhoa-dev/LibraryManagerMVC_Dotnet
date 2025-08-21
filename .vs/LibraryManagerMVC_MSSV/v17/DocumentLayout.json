@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\irepository\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\irepository\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\irepository\\icatogoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\irepository\\icatogoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DDF60D1-C38E-4056-A0E4-67466B78E438}|Models\\Models.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8939E1E6-F99E-4FD0-88BA-F4EC8C3E9B84}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|c:\\users\\lenovo\\downloads\\librarymanagermvc_mssv\\librarymanagermvc_mssv\\librarymanagermvc_mssv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C80EF244-706A-4C6E-815C-A8EE73E508E6}|LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj|solutionrelative:librarymanagermvc_mssv\\librarymanagermvc_mssv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IRepository\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IBookRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IRepository\\IBookRepository.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAWwAkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:50:01.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICatogoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\ICatogoryRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IRepository\\ICatogoryRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\ICatogoryRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IRepository\\ICatogoryRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:49:13.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\Repository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\Repository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\Repository.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAQwB8AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:52:24.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:49:28.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAsAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:49:39.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\BookRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\BookRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\BookRepository.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAmwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:52:42.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\CategoryRepository.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwBgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:51:05.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\Book\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\Book\\Create.cshtml",
+              "ViewState": "AQIAACsAAAAAAAAAAAAuwCoAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:29:44.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DataAccess\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAkwDAAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:40:15.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\Book\\Index.cshtml",
+              "ViewState": "AQIAADMAAAAAAAAAAAAewEIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:32:06.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Controllers\\BookController.cs",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Controllers\\BookController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:16:32.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAB0AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:18:57.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:18:55.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:17:50.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:35:20.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABIAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:37:10.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:39:05.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataAccess.csproj",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T06:39:55.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAzwBkAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:34:52.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\Program.cs",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:03:24.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:34:36.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250821071414_CategoryAndBookToDb.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20250821071414_CategoryAndBookToDb.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:14:14.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\UnitOfWork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:53:59.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250821070912_CategoryAndBookToDb.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20250821070912_CategoryAndBookToDb.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:09:12.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\appsettings.json",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T06:35:37.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LibraryManagerMVC_MSSV",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj",
+              "RelativeDocumentMoniker": "LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj",
+              "RelativeToolTip": "LibraryManagerMVC_MSSV\\LibraryManagerMVC_MSSV.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T07:01:20.237Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
