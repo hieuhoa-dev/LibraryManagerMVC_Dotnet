@@ -2,7 +2,91 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-5">
+    <h1 class="display-4 text-primary">
+        <i class="bi bi-book"></i> Library Management System
+    </h1>
+    <p class="lead">Manage your books and categories efficiently</p>
 </div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-book display-1 text-primary"></i>
+                </div>
+                <h5 class="card-title">Books</h5>
+                <p class="card-text">Browse, search, and manage all your books. Add new books, edit existing ones, or filter by categories.</p>
+                <div class="btn-group" role="group">
+                    <a asp-controller="Book" asp-action="Index" class="btn btn-primary">
+                        <i class="bi bi-list"></i> View Books
+                    </a>
+                    <a asp-controller="Book" asp-action="Create" class="btn btn-success">
+                        <i class="bi bi-plus-circle"></i> Add Book
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-tags display-1 text-success"></i>
+                </div>
+                <h5 class="card-title">Categories</h5>
+                <p class="card-text">Organize your books by categories. View all categories and see how many books belong to each one.</p>
+                <a asp-controller="Category" asp-action="Index" class="btn btn-success">
+                    <i class="bi bi-tags"></i> View Categories
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card bg-light">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <i class="bi bi-lightbulb"></i> Quick Actions
+                </h5>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="d-grid">
+                            <a asp-controller="Book" asp-action="Create" class="btn btn-outline-primary">
+                                <i class="bi bi-plus-circle"></i> Add New Book
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-grid">
+                            <a asp-controller="Book" asp-action="Index" class="btn btn-outline-info">
+                                <i class="bi bi-search"></i> Browse Books
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-grid">
+                            <a asp-controller="Category" asp-action="Index" class="btn btn-outline-success">
+                                <i class="bi bi-grid"></i> View Categories
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        transition: transform 0.2s;
+    }
+    
+    .card:hover {
+        transform: translateY(-5px);
+    }
+</style>

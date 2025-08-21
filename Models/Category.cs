@@ -13,7 +13,7 @@ namespace Models
         public int CategoryId { get; set; }
 
         [Required(ErrorMessage = "Tên danh mục là bắt buộc")]
-        public string CategoryName { get; set; }
+        public string CategoryName { get; set; } = string.Empty;
 
         public string? Description { get; set; }
     }

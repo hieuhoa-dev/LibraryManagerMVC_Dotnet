@@ -1,47 +1,45 @@
-﻿@* @model List<Book> *@
-
-@model IEnumerable<Book>
+﻿@model IEnumerable<Book>
 
 @{
     ViewData["Title"] = "Book Page";
 }
 
-
 <div class="container">
     <div class="row pt-4 pb-3">
         <div class="col-6">
             <h2 class="text-primary">
-                Book List
+                @if (ViewBag.CategoryName != null)
+                {
+                    <text>Books in Category: @ViewBag.CategoryName</text>
+                }
+                else
+                {
+                    <text>Book List</text>
+                }
             </h2>
         </div>
         <div class="col-6 text-end">
             <a asp-controller="Book" asp-action="Create" class="btn btn-primary">
                 <i class="bi bi-plus-circle"></i> Create New Book
             </a>
+            @if (ViewBag.CategoryName != null)
+            {
+                <a asp-controller="Book" asp-action="Index" class="btn btn-secondary ms-2">
+                    <i class="bi bi-arrow-left"></i> All Books
+                </a>
+            }
         </div>
     </div>
 
     <table class="table table-bordered table-striped">
         <thead>
             <tr>
-                <th>
-                    Title
-                </th>
-                <th>
-                    Author
-                </th>
-                <th>
-                    ISBN
-                </th>
-                <th>
-                    PublishedYear
-                </th>
-                <th>
-                    CategoryId
-                </th>
-                 <th>
-                    Action
-                </th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>ISBN</th>
+                <th>Published Year</th>
+                <th>Category</th>
+                <th>Actions</th>
             </tr>
         </thead>
         <tbody>
@@ -52,14 +50,25 @@
                     <td>@obj.Author</td>
                     <td>@obj.ISBN</td>
                     <td>@obj.PublishedYear</td>
-                    <td>@obj.CategoryId</td>
-                    <td class="d-flex justify-content-center">
-                        <div class="w-75 btn-group" role="group">
-                            <a asp-controller="Book" asp-action="Edit" asp-route-id="@obj.BookId" class="btn btn-primary mx-2">
-                                <i class="bi bi-pencil-fill m-2"></i> Edit
+                    <td>
+                        <a asp-controller="Book" asp-action="GetByCategory" asp-route-categoryId="@obj.CategoryId" 
+                           class="badge bg-primary text-decoration-none">
+                            @(obj.Category?.CategoryName ?? "N/A")
+                        </a>
+                    </td>
+                    <td>
+                        <div class="btn-group" role="group">
+                            <a asp-controller="Book" asp-action="Details" asp-route-id="@obj.BookId" 
+                               class="btn btn-info btn-sm">
+                                <i class="bi bi-eye"></i> Details
                             </a>
-                            <a asp-controller="Book" asp-action="Delete" asp-route-id="@obj.BookId" class="btn btn-danger mx-2">
-                                <i class="bi bi-trash-fill m-2"></i> Delete
+                            <a asp-controller="Book" asp-action="Edit" asp-route-id="@obj.BookId" 
+                               class="btn btn-primary btn-sm">
+                                <i class="bi bi-pencil"></i> Edit
+                            </a>
+                            <a asp-controller="Book" asp-action="Delete" asp-route-id="@obj.BookId" 
+                               class="btn btn-danger btn-sm">
+                                <i class="bi bi-trash"></i> Delete
                             </a>
                         </div>
                     </td>
@@ -67,4 +76,12 @@
             }
         </tbody>
     </table>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            <h4>No books found</h4>
+            <p>There are no books available in this category.</p>
+        </div>
+    }
 </div>

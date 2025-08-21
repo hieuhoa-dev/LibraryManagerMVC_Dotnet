@@ -1,0 +1,70 @@
+@model Book
+
+@{
+    ViewData["Title"] = "Edit Book";
+}
+
+<div class="card shadow border-0 mt-4">
+    <div class="card-header bg-warning bg-gradient ml-0 py-0">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h3 class="text-white py-2">Edit Book</h3>
+            </div>
+        </div>
+    </div>
+    <div class="card-body p-4">
+        <form method="post">
+            <input asp-for="BookId" hidden />
+            <div class="border p-3 mt-4">
+                <div class="mb-3 form-group">
+                    <label asp-for="Title" class="form-label"></label>
+                    <input asp-for="Title" class="form-control" />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3 form-group">
+                    <label asp-for="Author" class="form-label"></label>
+                    <input asp-for="Author" class="form-control" />
+                    <span asp-validation-for="Author" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3 form-group">
+                    <label asp-for="ISBN" class="form-label"></label>
+                    <input asp-for="ISBN" class="form-control" />
+                    <span asp-validation-for="ISBN" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3 form-group">
+                    <label asp-for="PublishedYear" class="form-label"></label>
+                    <input asp-for="PublishedYear" type="number" min="1000" max="2025" class="form-control" />
+                    <span asp-validation-for="PublishedYear" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3 form-group">
+                    <label asp-for="CategoryId" class="form-label">Category</label>
+                    <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.CategoryList">
+                        <option value="">-- Select Category --</option>
+                    </select>
+                    <span asp-validation-for="CategoryId" class="text-danger"></span>
+                </div>
+                
+                <div class="row">
+                    <div class="col-6 col-md-3">
+                        <button type="submit" class="btn btn-warning form-control">
+                            <i class="bi bi-pencil"></i> Update
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a asp-controller="Book" asp-action="Index" class="btn btn-outline-secondary form-control">
+                            <i class="bi bi-arrow-left"></i> Back to List
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

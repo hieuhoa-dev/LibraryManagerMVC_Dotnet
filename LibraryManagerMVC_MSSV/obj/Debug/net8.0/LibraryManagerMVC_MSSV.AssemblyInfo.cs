@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryManagerMVC_MSSV")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+470adc5b5d64e0ce0c7694893d993fffe2817561")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryManagerMVC_MSSV")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryManagerMVC_MSSV")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
