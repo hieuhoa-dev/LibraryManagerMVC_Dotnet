@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\LibraryManagerMVC_MSSV.props" />
-</Project>
